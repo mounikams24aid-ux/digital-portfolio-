@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mounika S — Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="nav">
+  <span class="nav-mark">MS</span>
+  <div class="nav-links">
+    <a href="#work">Work</a>
+    <a href="#skills">Skills</a>
+    <a href="#lab">Lab</a>
+    <a href="#notes">Notes</a>
+    <a href="#contact" class="nav-cta">Contact</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <p class="eyebrow">AI &amp; Data Science · Erode, Tamil Nadu</p>
+  <h1>Mounika&nbsp;S</h1>
+  <p class="hero-sub">I build systems that decide what matters first — task priority models, prediction pipelines, and the small interfaces around them.</p>
+  <div class="hero-links">
+    <a href="https://github.com/mounikams24aid-ux" target="_blank" rel="noopener">GitHub ↗</a>
+    <a href="https://linkedin.com/in/mounika-saravanan" target="_blank" rel="noopener">LinkedIn ↗</a>
+    <a href="mailto:mounikamouni28307@gmail.com">Email ↗</a>
+  </div>
+</header>
+
+<section class="queue-section" aria-label="task priority demo">
+  <p class="queue-label">a queue, sorted by a model — the idea behind IntelliTask</p>
+  <div class="queue" id="queue"></div>
+  <button class="queue-btn" id="resortBtn">Re-sort queue</button>
+</section>
+
+<main>
+
+  <section id="work" class="section">
+    <h2 class="section-title"><span class="section-num">01</span>Selected work</h2>
+
+    <article class="project">
+      <div class="project-head">
+        <h3>IntelliTask</h3>
+        <span class="tag">Academic major project</span>
+      </div>
+      <p class="project-desc">A full-stack to-do system where a scikit-learn model — not the user — decides what's urgent. Supervised learning ranks incoming tasks by priority; regression estimates completion time; clustering sorts tasks into categories without predefined labels.</p>
+      <ul class="project-facts">
+        <li><span>Accuracy</span>80–90% on priority prediction</li>
+        <li><span>Stack</span>Python, scikit-learn, HTML/CSS/JS</li>
+        <li><span>Role</span>End-to-end: model, API, dashboard</li>
+      </ul>
+    </article>
+
+    <article class="project">
+      <div class="project-head">
+        <h3>This site</h3>
+        <span class="tag">Personal project</span>
+      </div>
+      <p class="project-desc">A responsive personal portfolio built from scratch — mobile-first layout, Flexbox and media queries throughout, plus the two working pieces below: a small AI/DS quiz and a short-form notes section.</p>
+      <ul class="project-facts">
+        <li><span>Stack</span>HTML, CSS, vanilla JS</li>
+        <li><span>Layout</span>Mobile-first, no frameworks</li>
+        <li><span>Hosting</span>GitHub Pages</li>
+      </ul>
+    </article>
+  </section>
+
+  <section id="skills" class="section">
+    <h2 class="section-title"><span class="section-num">02</span>Toolkit</h2>
+    <div class="skills-grid">
+      <div class="skill-group">
+        <h4>Languages</h4>
+        <p>C · C++ · Java · Python</p>
+      </div>
+      <div class="skill-group">
+        <h4>Web</h4>
+        <p>HTML · CSS · JavaScript</p>
+      </div>
+      <div class="skill-group">
+        <h4>Data &amp; ML</h4>
+        <p>scikit-learn · pandas · MongoDB · Data Analytics</p>
+      </div>
+      <div class="skill-group">
+        <h4>Other</h4>
+        <p>Git/GitHub · Responsive Design</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="lab" class="section">
+    <h2 class="section-title"><span class="section-num">03</span>Quick quiz</h2>
+    <p class="section-intro">Five questions on AI &amp; data science fundamentals — the kind of thing I'm studying right now.</p>
+    <div class="quiz-card" id="quizCard">
+      <p class="quiz-progress" id="quizProgress">Question 1 of 5</p>
+      <p class="quiz-question" id="quizQuestion"></p>
+      <div class="quiz-options" id="quizOptions"></div>
+      <p class="quiz-feedback" id="quizFeedback"></p>
+    </div>
+  </section>
+
+  <section id="notes" class="section">
+    <h2 class="section-title"><span class="section-num">04</span>Notes</h2>
+    <p class="section-intro">Short write-ups from building things.</p>
+    <div class="notes-list">
+      <article class="note">
+        <p class="note-date">Building IntelliTask</p>
+        <h4>Why clustering, not just rules, for task categories</h4>
+        <p>Early on I hand-coded category rules — "if the word 'exam' appears, tag it academic." It broke constantly. Switching to unsupervised clustering on task text and metadata let the categories emerge from actual usage patterns instead of my assumptions, which held up much better once real, messy task data came in.</p>
+      </article>
+      <article class="note">
+        <p class="note-date">On accuracy numbers</p>
+        <h4>What 80–90% actually means here</h4>
+        <p>That range came from holding out a test set the model never trained on. It's a fair number, but it's not the same as "works perfectly in production" — edge cases like vague task titles still trip it up, which is the next thing I want to fix.</p>
+      </article>
+    </div>
+  </section>
+
+</main>
+
+<footer id="contact" class="footer">
+  <h2>Let's talk</h2>
+  <p>Open to Software Development and Data roles.</p>
+  <a class="footer-email" href="mailto:mounikamouni28307@gmail.com">mounikamouni28307@gmail.com</a>
+  <div class="footer-links">
+    <a href="https://github.com/mounikams24aid-ux" target="_blank" rel="noopener">GitHub</a>
+    <a href="https://linkedin.com/in/mounika-saravanan" target="_blank" rel="noopener">LinkedIn</a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
